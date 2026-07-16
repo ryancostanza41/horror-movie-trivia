@@ -1,0 +1,116 @@
+main {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body {
+    background-color: black;
+    color: crimson;
+}
+
+.headingCl p {
+    font-size: 25px;
+    font-style: italic;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+hr {
+    border-color: crimson;
+}
+
+p {
+    font-size: 30px;
+}
+
+.questionCl {
+    border-style: double;
+    border-width: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+button {
+    margin: 40px;
+    cursor: pointer;
+    width: 500px;
+    background-color: mintcream;
+    border-color: antiquewhite;
+    border-style: solid;
+    border-width: 5px;
+}
+
+button:hover {
+    background-color: antiquewhite;
+}
+
+.rulesCl ul {
+    list-style-type: none;
+    font-size: 20px;
+}
+
+.rulesCl {
+    margin-left: 20%;
+    margin-right: 20%;
+    max-height: 50px;
+    transition: max-height 0.4s ease;
+}
+
+.rulesCl summary {
+    cursor: pointer;
+}
+
+.rulesCl p {
+    font-size: 20px;
+}
+
+details[open] {
+    background-color: antiquewhite;
+    max-height: 500px;
+}
+
+.resultWrongCl {
+    background-color: red;
+}
+
+.addXCl {
+  position: relative;
+}
+
+.addXCl::after {
+  content: "✕";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 60px;
+  color: red;
+  pointer-events: none;
+}
+
+.greenBoxCl {
+    background-color: green !important;
+}
+
+.resultRightCl {
+    background-color: green;
+}
+
+.resultCl {
+    font-size: 30px;
+    color: black;
+    margin-left: 20%;
+    margin-right: 20%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.nextButtonCl button {
+    font-size: 25px;
+}
